@@ -104,12 +104,15 @@ The server takes the same requests the app's assistant does. Once connected:
 
 ## Related pages
 
-- [Claude trading bot](https://www.miramarket.org/claude-trading-bot): the Claude Code command, the connector
-  for Claude on the web, and what the strategy card lets you do in chat.
-- [Polymarket MCP server](https://www.miramarket.org/polymarket-mcp): what this server answers for Polymarket
-  specifically, and the guardrails in plain language.
-- [Polymarket trading bots compared](https://www.miramarket.org/polymarket-trading-bots): where an agent sits
-  next to a hosted terminal, a stop-loss service, copy trading and an open-source bot.
+- [AI trading agent](https://www.miramarket.org/ai-trading-agent): what an assistant may do to an account, the
+  budget and approvals it works inside, and the three things sold as an AI trading agent.
+- [How to set a stop loss on Polymarket](https://www.miramarket.org/polymarket-stop-loss): the exact rule, a
+  worked example, what fails on the CLOB, and how the tools people use instead differ.
+- [Polymarket conditional orders](https://www.miramarket.org/polymarket-conditional-orders): gating a buy on
+  odds and attaching take-profit and stop-loss exits beneath it.
+- [Hedge a Polymarket position with Hyperliquid perps](https://www.miramarket.org/hedge-polymarket-with-hyperliquid):
+  a two-leg strategy and the pin risk where both legs lose.
+- [Pricing](https://www.miramarket.org/pricing): no subscription; 0.1% when a position opens, nothing to close.
 
 ## Safety boundary
 
